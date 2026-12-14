@@ -34,5 +34,3 @@ The project combines a modern frontend with a backend to provide an engaging spa
 - Node.js
 - Express.js
 - MongoDB
-
-## 📁 Project
